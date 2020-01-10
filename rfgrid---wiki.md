@@ -1,5 +1,3 @@
-# rfgrid official wiki
-
 ## Background
 This project started in September 2019 as a Senior Project concept for the Electrical and Computer Engineering program at Dalhousie University. The group consists of Mark Hooper, Burak Ozter and Cathy Song. 
 
